@@ -1,0 +1,1 @@
+This is reading-tracker app that will be full stack app in: Typescript, Java, React, etc. This file will include more text as I am progressing through project. 
